@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Chapter & membership inquiries
+    url: https://cit.acm.org/contact/
+    about: Contact faculty sponsors about ACM student membership, Group 65644, events, or general chapter questions.
+  - name: Report a security vulnerability (private)
+    url: https://github.com/ACM-CIT/.github/blob/main/SECURITY.md
+    about: Do not report security issues publicly. Read the private reporting policy first.

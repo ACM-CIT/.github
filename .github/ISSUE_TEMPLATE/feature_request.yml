@@ -1,0 +1,28 @@
+name: Feature or documentation request
+description: Propose a scoped enhancement, content update, or documentation improvement.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Keep proposals scoped to a concrete problem or chapter need.
+        For general chapter inquiries or membership questions, please use https://cit.acm.org/contact/ instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+      description: What issue does this solve, or why would it help students, visitors, or maintainers?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the suggested solution or content update.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Alternatives or additional context (optional)
+      description: Include relevant links, references, or constraints.
