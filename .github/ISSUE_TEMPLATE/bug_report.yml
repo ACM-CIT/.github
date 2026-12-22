@@ -1,0 +1,45 @@
+name: Bug report
+description: Report a reproducible bug, broken link, or accessibility issue.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue. **Do not include passwords, tokens, personal phone numbers, or private student data.**
+        For security vulnerabilities, stop and follow the repository's or organization's `SECURITY.md` privately.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the problem and the affected page, file, or feature.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the minimal steps needed to reproduce the issue.
+      placeholder: |
+        1. Go to ...
+        2. Click or run ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe what you expected to happen instead.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (optional)
+      description: Browser, OS, viewport width, or Node.js version if relevant.
+      placeholder: e.g., Chrome on Windows, 390px mobile viewport
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or sanitized logs (optional)
+      description: Remove any credentials or personal information before attaching.
